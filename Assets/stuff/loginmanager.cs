@@ -15,7 +15,7 @@ public class LoginManager : MonoBehaviour
     {
         if (passwordInput.text == correctPassword && usernameInput.text == correctUsername)
         {
-            SceneManager.LoadScene("SampleScene"); 
+            SceneManager.LoadScene("tut"); 
             // Change to your scene name
         }
         else
